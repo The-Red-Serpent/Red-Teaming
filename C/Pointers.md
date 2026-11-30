@@ -63,7 +63,7 @@ Pointer arithmetic is the process of performing arithmetic operations on a point
 int arr[] = {10, 20, 30};
 int *p = arr;
 
-p++;
+p++; or *(p+1)
 ```
 
 Here, `p++` moves the pointer from `arr[0]` to `arr[1]`.
@@ -98,10 +98,59 @@ p++
 p--
 ```
 
-You can also use:
+
+## Writing Through a Pointer (Indirect Assignment)
+
+Writing through a pointer is the process of modifying the value of a variable indirectly using a pointer.Instead of accessing the variable directly, we use the dereference operator `*` to modify the value stored at the memory address held by the pointer.
+
+Example:
+
+c
 
 ```c
-*(p + 2)
+int x = 10;
+int *p = &x;
+
+*p = 42;
+
+printf("%d", x);  // 42
 ```
+
+- `x` initially contains the value `10`.
+- `p` stores the memory address of `x`.
+- `*p` accesses the value stored at that address.
+- `*p = 42` modifies the value of `x` through the pointer.
+- Now `x` contains `42`.
+
+### Visual Diagram
+
+text
+
+```text
+       BEFORE MODIFICATION
+
+              p
+              │
+              │ stores address of x
+              ▼
+       ┌─────────────┐
+       │     10      │
+       └─────────────┘
+              x
+
+
+       AFTER *p = 42
+
+              p
+              │
+              │ dereference (*p)
+              ▼
+       ┌─────────────┐
+       │     42      │
+       └─────────────┘
+              x
+```
+
+
 
 
