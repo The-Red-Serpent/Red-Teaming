@@ -4,8 +4,10 @@ A preprocessor is a program that processes the C source code before it is passed
 Preprocessor directives always begin with #.They do not end with a semicolon.They are executed before the actual compilation process.
 
 Example:
+```
 #include <stdio.h>
 #define PI 3.14
+```
 
 ## Types of Preprocessor Directives
 
@@ -22,13 +24,15 @@ A. Object-like Macro
 It defines a symbolic name for a value.
 
 Syntax:
-
+```
 #define name value
+```
 
 Example:
-
+```
 #include <stdio.h>
 #define PI 3.14
+
 
 int main() {
     float r = 5;
@@ -38,7 +42,7 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 
 Area = 78.500000
@@ -50,7 +54,7 @@ B. Function-like Macro
 It behaves like a function but performs text substitution.
 
 Example:
-
+```
 #include <stdio.h>
 
 #define SQUARE(x) ((x) * (x))
@@ -59,6 +63,7 @@ int main() {
     printf("%d", SQUARE(5));
     return 0;
 }
+```
 
 Output:
 
@@ -122,7 +127,7 @@ A. #ifdef
 Checks whether a macro is defined.
 
 Example:
-
+```
 #include <stdio.h>
 
 #define AGE 20
@@ -135,7 +140,7 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 
 AGE is defined
@@ -145,7 +150,7 @@ B. #ifndef
 Checks whether a macro is not defined.
 
 Example:
-
+```
 #include <stdio.h>
 
 #ifndef PI
@@ -156,7 +161,7 @@ int main() {
     printf("%f", PI);
     return 0;
 }
-
+```
 Output:
 
 3.140000
@@ -166,7 +171,7 @@ C. #if and #else
 Used to check conditions.
 
 Example:
-
+```
 #include <stdio.h>
 
 #define NUM 10
@@ -181,7 +186,7 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 
 Number is greater than 5
@@ -190,7 +195,7 @@ Number is greater than 5
 The #undef directive is used to undefine an already defined macro.
 
 Example:
-
+```
 #include <stdio.h>
 
 #define VALUE 100
@@ -201,7 +206,7 @@ int main() {
     printf("Macro undefined");
     return 0;
 }
-
+```
 Output:
 
 Macro undefined
@@ -221,7 +226,7 @@ __STDC__	Indicates standard C conformance when defined
 
 
 Example:
-
+```
 #include <stdio.h>
 
 int main() {
@@ -234,11 +239,11 @@ int main() {
     return 0;
 }
 
-
+```
 ## Compilation Process in C
 
 A C program generally passes through four main stages:
-
+```
 SOURCE CODE
             |
             v
@@ -258,6 +263,7 @@ SOURCE CODE
             |
             v
       EXECUTABLE FILE
+```
 
 Stage	Function
 
@@ -281,8 +287,3 @@ Linker	Combines object files and libraries
 #endif	Ends conditional compilation
 #pragma	Gives compiler-specific instructions
 #error	Generates a compilation error
-
-
-My suggestion: Focus especially on #include, #define, #undef, #ifdef, #ifndef and conditional compilation. Understand their syntax and practise one program for each.
-
-These are the fundamentals you should know before moving to advanced C topics. 😊
