@@ -276,14 +276,14 @@ Linker	Combines object files and libraries
 
 ## Directive	Use
 
-#include	Includes header files
-#define	Defines macros
-#undef	Removes macro definition
-#ifdef	Checks if macro is defined
-#ifndef	Checks if macro is not defined
-#if	Checks a condition
-#else	Alternative condition
-#elif	Additional condition
-#endif	Ends conditional compilation
-#pragma	Gives compiler-specific instructions
-#error	Generates a compilation error
+- #include	Includes header files
+- #define	Defines macros
+- #undef	Removes macro definition
+- #ifdef	Checks if macro is defined
+- #ifndef	Checks if macro is not defined
+- #if	Checks a condition
+- #else	Alternative condition
+- #elif	Additional condition
+- #endif	Ends conditional compilation
+- #pragma	Gives compiler-specific instructions
+- #error	Generates a compilation error
