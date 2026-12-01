@@ -343,13 +343,10 @@ For example:
 
 This creates security and maintenance problems:
 
-    Passwords need periodic rotation.
-
-    Administrators must manually update passwords.
-
-    Passwords may be stored in scripts or configuration files.
-
-    The same password might be reused across multiple servers.
+- Passwords need periodic rotation.
+- Administrators must manually update passwords.
+- Passwords may be stored in scrpts or configuration files.
+- The same password might be reused across multiple servers.
 
 GMSA solves these problems by automatically managing passwords through Active Directory.
 
@@ -358,13 +355,10 @@ KDS stands for Key Distribution Service.It is a Windows Server service responsib
 
 Functions of KDS:
 
-    Helps generate managed passwords.
-
-    Uses the KDS Root Key as cryptographic secret material.
-
-    Supports consistent password generation across domain controllers.
-
-    Supports automatic password rotation.
+- Helps generate managed passwords.
+- Uses the KDS Root Key as cryptographic secret material.
+- Supports consistent password generation across domain controllers.
+- Supports automatic password rotation.
 
 ## KDS Root Key
 
@@ -372,15 +366,11 @@ The Key Distribution Service (KDS) Root Key is a cryptographic key in Active Dir
 
 How does KDS Root Key work?
 
-    Administrator creates a KDS Root Key.
-
-    The key is stored in Active Directory.
-
-    Domain controllers receive the key through AD replication.
-
-    KDS uses the Root Key and other inputs to generate GMSA passwords.
-
-    Authorized computers can retrieve the managed password information from domain controllers.
+- Administrator creates a KDS Root Key.
+- The key is stored in Active Directory.
+- Domain controllers receive the key through AD replication.
+- KDS uses the Root Key and other inputs to generate GMSA passwords.
+- Authorized computers can retrieve the managed password information from domain controllers.
 
 ## Important Components
 | Component | Purpose |
