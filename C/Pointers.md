@@ -152,5 +152,40 @@ text
 ```
 
 
+## Function Pointer
+A function pointer is a pointer that stores the address of a function, allowing the function to be called indirectly through the pointer. It provides flexibility in invoking functions dynamically. The parenthesis around the pointer_name is necessary, otherwise, it will be treated as a function declaration with the return type of return_type* and name pointer_name.A function pointer must have the same return type and parameter types as the function it points to.Declaring the function pointer with the correct function signature ensures that the function can be called safely through the pointer.
 
+Syntax:
+```
+function_return_type(*Pointer_name)(function argument list)
+```
 
+Example:
+```
+void (*ptr)() = &hello;
+```
+- return_type: The type of the value that the function returns.
+- parameter_types: The types of the parameters the function takes.
+- pointer_name: The name of the function pointer.
+
+Example: 
+```
+#include <stdio.h>
+
+int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    // 1. Declaration: return_type (*pointer_name)(param_types)
+    int (*fptr)(int, int);
+
+    // 2. Assignment: '&' is optional because a function name decays to its address
+    fptr = add; 
+
+    // 3. Calling: Both dereferencing (*fptr) and direct calls (fptr) work
+    printf("Result: %d\n", fptr(10, 5)); // Outputs 15
+    return 0;
+}
+
+```
