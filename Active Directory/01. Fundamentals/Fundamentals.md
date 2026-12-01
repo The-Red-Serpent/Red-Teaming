@@ -391,6 +391,26 @@ How does KDS Root Key work?
 | `msDS-ManagedPasswordPreviousId` | Not a standard documented gMSA attribute. Do not confuse it with `msDS-ManagedPasswordId`. |
 
 
+## LAPS
+LAPS (Local Administrator Password Solution, now natively known as Windows LAPS) is a Microsoft security feature that automatically generates, rotates, and stores unique local administrator passwords for domain-joined devices in Active Directory or Microsoft Entra ID. Instead of sharing one static local admin password across many machines, each device gets its own randomized password that only authorized administrators can view. It is Implememted to make sure that  If one machine is compromised, attackers cannot reuse its local admin password on other devices via pass-the-hash or credential replay attacks
+
+## LAPS Abuse
+The main attack scenario is excessive permissions on LAPS password attributes.
+
+For example:
+
+- An ordinary domain user has permission to read LAPS passwords.
+- That user retrieves the local administrator password of PC01.
+- The user can potentially authenticate as the local administrator on PC01.
+
+| Attribute | Purpose |
+| --- | --- |
+| `ms-Mcs-AdmPwd` | Stores legacy LAPS password |
+| `ms-Mcs-AdmPwdExpirationTime` | Password expiration timestamp |
+| `msLAPS-Password` | Stores Windows LAPS password |
+| `msLAPS-EncryptedPassword` | Stores encrypted Windows LAPS password |
+| `msLAPS-PasswordExpirationTime` | Password expiration timestamp |
+| `msLAPS-EncryptedPasswordHistory` | Stores encrypted password history, when configured |
 ## Tombstone
 Tombstone is a container object in AD that holds deleted AD objects. When an object is deleted and the Recycle Bin is not enabled, the object enters the **Tombstone state** as a part of Active Directory’s internal process for marking deleted objects. When an object is deleted from AD, the object remains for a set period of time known as the `Tombstone Lifetime,` and the `isDeleted` attribute is set to `TRUE`. Once an object exceeds the `Tombstone Lifetime`, it will be entirely removed.
 
