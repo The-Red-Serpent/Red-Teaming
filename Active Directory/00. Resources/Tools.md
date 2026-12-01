@@ -46,6 +46,7 @@
 - `ldapdomaindump`
 - `windapsearch`
 - `ldeep`
+- `Powerview.py`
 
 ### GPO Enumeration
 - https://github.com/cogiceo/gpohound
