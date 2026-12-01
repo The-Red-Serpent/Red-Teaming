@@ -368,7 +368,7 @@ Functions of KDS:
 
 ## KDS Root Key
 
-KDS Root Key is a cryptographic secret key stored in Active Directory that provides the foundation for generating GMSA passwords. Think of it as a master cryptographic secret used by the KDS password-generation mechanism.
+The Key Distribution Service (KDS) Root Key is a cryptographic key in Active Directory (AD) that facilitates the secure generation and distribution of passwords for Group Managed Service Accounts (gMSA). It is stored within AD and ensures that only authorized Domain Controllers (DCs) can generate and manage gMSA passwords. 
 
 How does KDS Root Key work?
 
