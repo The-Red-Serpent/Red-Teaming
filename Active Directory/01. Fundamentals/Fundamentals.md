@@ -323,6 +323,83 @@ The `adminCount` attribute is like a “VIP badge” on certain accounts. If a u
 Machine Account Quota (MAQ), or `ms-DS-MachineAccountQuota`, is an Active Directory (AD) setting that determines the maximum number of computer accounts an individual non-administrative user is allowed to create in the domain.
 <br></br>
 
+## Group Managed Service Account
+A Group Managed Service Account (gMSA) is a specialized, non-interactive Active Directory domain account (msDS-GroupManagedServiceAccount) designed to provide automatic password management and simplified Service Principal Name (SPN) management for Windows services, scheduled tasks, and application pools running across one or multiple servers. Only computer accounts or security groups explicitly listed in the account's PrincipalsAllowedToRetrieveManagedPassword attribute can query a domain controller over secure RPC to retrieve the current and previous password blobs.
+
+Example:
+```
+COMPANY\gmsa_web$
+```
+
+The $ symbol at the end identifies it as a managed service account.
+
+Traditionally, services run using normal domain service accounts.
+
+For example:
+
+    Username: DOMAIN\svc_sql
+
+    Password: MyPassword123
+
+This creates security and maintenance problems:
+
+    Passwords need periodic rotation.
+
+    Administrators must manually update passwords.
+
+    Passwords may be stored in scripts or configuration files.
+
+    The same password might be reused across multiple servers.
+
+GMSA solves these problems by automatically managing passwords through Active Directory.
+
+## KDS
+KDS stands for Key Distribution Service.It is a Windows Server service responsible for supporting the generation and management of GMSA passwords.
+
+Functions of KDS:
+
+    Helps generate managed passwords.
+
+    Uses the KDS Root Key as cryptographic secret material.
+
+    Supports consistent password generation across domain controllers.
+
+    Supports automatic password rotation.
+
+## KDS Root Key
+
+KDS Root Key is a cryptographic secret key stored in Active Directory that provides the foundation for generating GMSA passwords. Think of it as a master cryptographic secret used by the KDS password-generation mechanism.
+
+How does KDS Root Key work?
+
+    Administrator creates a KDS Root Key.
+
+    The key is stored in Active Directory.
+
+    Domain controllers receive the key through AD replication.
+
+    KDS uses the Root Key and other inputs to generate GMSA passwords.
+
+    Authorized computers can retrieve the managed password information from domain controllers.
+
+## Important Components
+| Component | Purpose |
+| --- | --- |
+| GMSA | Managed service account used to run applications and services. |
+| KDS | Key Distribution Service used for generating managed passwords. |
+| KDS Root Key | Cryptographic key used by domain controllers to generate managed passwords. |
+| Domain Controller | Provides managed password information to authorized computers. |
+| Authorized Principals | Computers or groups permitted to retrieve the managed password. |
+
+## Important Attributes
+| Attribute | Purpose |
+| --- | --- |
+| `msDS-ManagedPassword` | Contains the managed password data for the gMSA, including the current password and related password information. |
+| `msDS-ManagedPasswordId` | Identifies the current managed password version. |
+| `msDS-ManagedPasswordInterval` | Specifies the password rotation interval, in days. |
+| `msDS-GroupMSAMembership` | Contains the security descriptor that determines which computers or groups are authorized to retrieve the managed password. |
+| `msDS-ManagedPasswordPreviousId` | Not a standard documented gMSA attribute. Do not confuse it with `msDS-ManagedPasswordId`. |
+
 
 ## Tombstone
 Tombstone is a container object in AD that holds deleted AD objects. When an object is deleted and the Recycle Bin is not enabled, the object enters the **Tombstone state** as a part of Active Directory’s internal process for marking deleted objects. When an object is deleted from AD, the object remains for a set period of time known as the `Tombstone Lifetime,` and the `isDeleted` attribute is set to `TRUE`. Once an object exceeds the `Tombstone Lifetime`, it will be entirely removed.
