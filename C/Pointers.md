@@ -189,3 +189,33 @@ int main() {
 }
 
 ```
+
+## Structure Pointer
+A structure pointer in C is a pointer variable that stores the memory address of a structure variable. It is used to access and modify the members of a structure using the -> (arrow) operator.
+
+Syntax:
+```
+struct structure_name *pointer_name;
+```
+Example:
+```
+#include <stdio.h>
+
+struct Student {
+    int id;
+    float marks;
+};
+
+int main() {
+    struct Student s1 = {101, 85.5};
+
+    struct Student *ptr;
+
+    ptr = &s1;
+
+    printf("ID = %d\n", ptr->id);
+    printf("Marks = %.2f\n", ptr->marks);
+
+    return 0;
+}
+```
