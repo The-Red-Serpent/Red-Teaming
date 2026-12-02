@@ -33,23 +33,7 @@ A data type is an attribute that tells the computer how to interpret, store, and
 
 <br></br>
 
-# Windows Data Types
-typedef lets you create a new name (alias) for an existing data type. The biggest difference between a signed and unsigned binary number is that the far left bit is used to denote whether or not the number has a negative sign. The rest of the bits are then used to denote the value normally. This first bit, the sign bit, is used to denote whether it's positive (with a 0) or negative (with a 1)
 
-```
-typedef int <new_alias_name>;
-```
-
-
-| Data Type   | Definition / Equivalent                                        |              Size | Example                             | Common Uses                                          |
-| ----------- | -------------------------------------------------------------- | ----------------: | ----------------------------------- | ---------------------------------------------------- |
-| **BYTE**    | `typedef unsigned char BYTE;`<br>Equivalent to `unsigned char` |        **1 Byte** | `BYTE b = 0x41;`                    | Binary data, encryption keys, file parsing           |
-| **WORD**    | `typedef unsigned short WORD;`                                 |       **2 Bytes** | `WORD port = 80;`                   | Network ports, PE file structures, flags             |
-| **DWORD**   | `typedef unsigned long DWORD;`                                 |      **4 Bytes*** | `DWORD pid = 1234;`                 | Process IDs, thread IDs, registry values, PE headers |
-| **DWORD64** | `typedef unsigned long long DWORD64;`                          |       **8 Bytes** | `DWORD64 address = 0x7FF6ABCD1234;` | 64-bit addresses, kernel structures, debugging       |
-| **BOOL**    | `typedef int BOOL;`                                            |      **4 Bytes*** | `BOOL success = TRUE;`              | API return values, conditional checks                |
-| **HANDLE**  | `typedef void* HANDLE;` A HANDLE is a reference to a Windows object.                                       | **Pointer-sized** | `HANDLE hProcess;`                  | Processes, threads, files, tokens, mutexes, events   |
-| **LPVOID**  | `typedef void* LPVOID;`                                        | **Pointer-sized** | `LPVOID buffer;`                    | Generic pointers, memory allocation, API buffers     |
 
 ## Format Specifier
 | Data Type            | `printf()` Format Specifier |
