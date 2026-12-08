@@ -2,7 +2,8 @@
 https://github.com/koutto/pi-pwnbox-rogueap/blob/main/mindmap/WiFi-Hacking-MindMap-v1.png
 
 ### Guide
-https://ricardojoserf.github.io/wifiguide/
+- https://ricardojoserf.github.io/wifiguide/
+- https://zeyadazima.com/notes/oswplaybook/#attacking-wpa-enterprise
 
 ### Notes
 * Wifi Pentesting - [https://www.notion.so/Red-Team-Notes-26dabf92dc0f800ebb7ee35a93d2ea58](https://www.notion.so/Red-Team-Notes-26dabf92dc0f800ebb7ee35a93d2ea58)
