@@ -207,7 +207,7 @@
 |Namechk|[https://namechk.com/](https://namechk.com/)|
 |IDCrawl|[https://www.idcrawl.com/username](https://www.idcrawl.com/username)|
 |DNSChecker|[https://dnschecker.org/social-media-name-checker.php](https://dnschecker.org/social-media-name-checker.php)|
-|UserSearch|[https://usersearch.org/](https://usersearch.org/)|
+|UserSearch|[https://usersearch.com/](https://usersearch.com/)|
 |AnalyzeID|[https://analyzeid.com/username/](https://analyzeid.com/username/)|
 |PeekYou Username|[https://www.peekyou.com/username](https://www.peekyou.com/username)|
 |NameCheckr|[https://www.namecheckr.com/](https://www.namecheckr.com/)|
