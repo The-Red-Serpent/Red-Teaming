@@ -73,6 +73,7 @@ sudo apt install -y \
     rofi  ripgrep tree seclists kali-desktop-i3 assetfinder
 
 pipx install git+https://github.com/RedByte1337/CredSpy.git
+pipx install tldr
 
 
 echo "[+] Configuring Docker..."
