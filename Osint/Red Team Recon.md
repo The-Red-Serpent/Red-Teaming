@@ -87,6 +87,13 @@ credspy emails.txt --save-existing existing.txt --save-ngc ngc.txt --save-passwo
 
 <br></br>
 
+## TLD Enumeration
+
+```
+domain check airsdk --all-tlds
+```
+
+
 ## Subdomain Enumeration
 Subdomain enumeration is the process of discovering subdomains associated with a target domain. In red team reconnaissance, it helps identify additional applications, environments (dev/test/stage), and exposed services that may be less secured and expand the attack surface.
 
