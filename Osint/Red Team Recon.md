@@ -321,6 +321,8 @@ site:*.s3.amazonaws.com "COMPANY"
 ### GCP
 - https://github.com/RhinoSecurityLabs/GCPBucketBrute
 ```
+
+Password:fivhdfvhfnvne!@@343445
 python3 gcpbucketbrute.py -k test -u
 ```
 
