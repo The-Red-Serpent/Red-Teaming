@@ -211,6 +211,11 @@ gitleaks detect --source https://github.com/org/repo.git --report-path gitleaks-
 ```
 trufflehog git  --repo=https://github.com/org/repo.git --json > trufflehog-report.json
 ```
+
+- To scan a Complete Organization
+```
+trufflehog github --org <orgname>
+```
 <br></br>
 ## Cloud Asset  Enumeration
 Cloud enumeration is the process of identifying a company’s cloud usage and assets such as cloud providers, storage, compute services, and exposed endpoints. In red team reconnaissance, it helps discover cloud infrastructure (AWS, Azure, GCP), misconfigurations, and publicly accessible services that may expand the attack surface.
