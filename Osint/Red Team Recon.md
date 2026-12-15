@@ -90,8 +90,16 @@ credspy emails.txt --save-existing existing.txt --save-ngc ngc.txt --save-passwo
 ## TLD Enumeration
 
 ```
-domain check airsdk --all-tlds
+domain check <Domain_Name> --all-tlds
 ```
+```
+ds <domainname> --tld all
+```
+
+```
+dnstwist --registered example.com
+```
+
 
 
 ## Subdomain Enumeration
