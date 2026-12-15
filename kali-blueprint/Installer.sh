@@ -70,7 +70,7 @@ sudo apt install -y \
     nodejs npm cargo rustc golang-go \
     docker.io docker-compose zram-tools \
     zsh tmux jq btop fastfetch lsd  ranger fontconfig open-vm-tools open-vm-tools-desktop fuse wordlists \
-    rofi  ripgrep tree seclists kali-desktop-i3 assetfinder
+    rofi  ripgrep tree seclists kali-desktop-i3 assetfinder isc-dhcp-client nbtscan
 
 pipx install git+https://github.com/RedByte1337/CredSpy.git
 pipx install tldr
@@ -108,6 +108,7 @@ echo "[+] Installing Active Directoty Tools..."
 sudo apt install -y bloodhound bloodhound-ce-python ldeep bloodyad snaffler-ng python3-ldapdomaindump
 cargo install rusthound-ce
 cargo install rustscan
+cargo install domain-utils
 pipx install smbclientng
 
 echo "[+] Installing Recon Tools......"
