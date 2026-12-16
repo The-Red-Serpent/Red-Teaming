@@ -44,7 +44,7 @@ exec_always --no-startup-id picom --config ~/.config/picom/picom.conf
 bindsym $mod+Shift+x exec --no-startup-id betterlockscreen -l blur
 ## wallapaper
 # Set wallpaper on startup
-exec_always --no-startup-id feh --bg-fill ~/Downloads/Gurren_Lagann.webp
+exec_always --no-startup-id feh --bg-fill ~/Downloads/shockwave.jpeg
 
 # Use pactl to adjust volume in PulseAudio.
 set $refresh_i3status killall -SIGUSR1 i3status
@@ -149,6 +149,7 @@ bindsym $mod+8 workspace number $ws8
 bindsym $mod+9 workspace number $ws9
 bindsym $mod+0 workspace number $ws10
 
+
 # move focused container to workspace
 bindsym $mod+Shift+1 move container to workspace number $ws1
 bindsym $mod+Shift+2 move container to workspace number $ws2
@@ -245,3 +246,5 @@ client.urgent           #ff0000 #ff0000 #ffffff #ff0000 #ff0000
 exec_always --no-startup-id xset s off
 exec_always --no-startup-id xset -dpms
 exec_always --no-startup-id xset s noblank
+
+exec --no-startup-id xrandr --output Virtual-1 --mode 1920x1080
