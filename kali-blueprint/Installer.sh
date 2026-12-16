@@ -109,6 +109,7 @@ sudo apt install -y bloodhound bloodhound-ce-python ldeep bloodyad snaffler-ng p
 cargo install rusthound-ce
 cargo install rustscan
 cargo install domain-utils
+cargo install feroxbuster
 cargo install --git https://github.com/AminulBD/ds
 pipx install smbclientng
 
