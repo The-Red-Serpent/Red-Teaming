@@ -70,7 +70,8 @@ sudo apt install -y \
     nodejs npm cargo rustc golang-go \
     docker.io docker-compose zram-tools \
     zsh tmux jq btop fastfetch lsd  ranger fontconfig open-vm-tools open-vm-tools-desktop fuse wordlists \
-    rofi  ripgrep tree seclists kali-desktop-i3 assetfinder isc-dhcp-client nbtscan dnstwist
+    rofi  ripgrep tree seclists kali-desktop-i3 assetfinder isc-dhcp-client nbtscan dnstwist \
+    whatweb sslscan
 
 pipx install git+https://github.com/RedByte1337/CredSpy.git
 pipx install tldr
