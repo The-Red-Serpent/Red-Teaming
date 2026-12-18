@@ -73,6 +73,7 @@ sudo apt install -y \
     rofi  ripgrep tree seclists kali-desktop-i3 assetfinder isc-dhcp-client nbtscan dnstwist \
     whatweb sslscan
 
+sudo apt install -y python3-impacket impacket-scripts
 pipx install git+https://github.com/RedByte1337/CredSpy.git
 pipx install tldr
 
