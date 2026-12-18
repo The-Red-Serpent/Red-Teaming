@@ -74,6 +74,7 @@ sudo apt install -y \
     whatweb sslscan
 
 sudo apt install -y python3-impacket impacket-scripts
+sudo apt install -y ntpsec-ntpdate
 apt install -y evil-winrm
 pipx install git+https://github.com/RedByte1337/CredSpy.git
 pipx install tldr
