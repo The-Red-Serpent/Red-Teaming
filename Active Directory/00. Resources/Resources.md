@@ -2,6 +2,9 @@
 - [https://radioactivedirectory.com/](https://radioactivedirectory.com/)
 - https://sourcesudo.com/
 
+## Explain Active Directory Attacks
+https://explainthehack.com/
+
 ## AD Mind Maps
 https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2025.03.excalidraw.svg
 
@@ -79,7 +82,7 @@ https://orange-cyberdefense.github.io/ocd-mindmaps/img/mindmap_ad_dark_classic_2
 * https://redteamrecipes.com/blog/Evasion/
 
 
-## Relay Attacks
+##  NTLM Relay Attacks
 https://github.com/rootsecdev/relay_bible
 
 ## Pre Compiled Binaries
@@ -94,6 +97,7 @@ https://github.com/rootsecdev/relay_bible
 
 ## BOF's
 * https://chryzsh.github.io/awesome-bof/site/
+* https://blog.whispergate.org/blog/red-team/malware-development/bof-development/what-is-a-bof.md
 
 ## Compiling Exploits
 * https://hackwithmike.com/oscp/compiling-exploits
