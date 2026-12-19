@@ -285,7 +285,8 @@ A RID is the last part of a Security Identifier (SID) in Windows, used to unique
 <p align="justify">Global Unique Identifier is a unique 128-bit value assigned when a domain user or group is created. This GUID value is unique across the enterprise, similar to a MAC address. Every single object created by Active Directory is assigned a GUID, not only user and group objects. The GUID is stored in the `ObjectGUID` attribute</p>
 <br></br>
 
-
+## Foreign Security Principals
+A foreign security principal (FSP) is an object created in AD to represent a security principal that belongs to a trusted external forest. They are created when an object such as a user, group, or computer from an external (outside of the current) forest is added to a group in the current domain. They are created automatically after adding a security principal to a group. Every foreign security principal is a placeholder object that holds the SID of the foreign object (an object that belongs to another forest.) Windows uses this SID to resolve the object's name via the trust relationship. FSPs are created in a specific container named ForeignSecurityPrincipals with a distinguished name like cn=ForeignSecurityPrincipals,dc=inlanefreight,dc=local.
 
 ## Access Control List
 An Access Control List (ACL) in Active Directory (AD) is an ordered collection of rules that determines which users, groups, or service accounts (known as security principals) can access or modify a specific directory object (such as a user account, group, Organizational Unit [OU], or computer object) and what actions they are allowed to perform.
