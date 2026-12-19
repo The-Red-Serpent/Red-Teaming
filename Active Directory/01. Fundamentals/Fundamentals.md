@@ -38,6 +38,12 @@ An Organizational Unit (OU) is a container in an Active Directory domain that or
 </p>
 <br></br>
 
+## Schema
+ A Schema is a set of rules and definitions that tells Active Directory:
+- What types of objects can be created.
+- What information each object can store.
+- What attributes each object can have.
+- What rules must be followed when creating or modifying objects.
 
 ## Site
 An Active Directory Site is a logical representation of a physical network location that consists of one or more well-connected IP subnets. Sites are used by Active Directory to optimize authentication, replication, and the location of domain services by reflecting the organization's network topology rather than its administrative structure.
