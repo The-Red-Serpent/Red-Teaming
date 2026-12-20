@@ -13,8 +13,8 @@
 - Wi-Fi / Wireless Penetration Testing
   - CWPE
 
-- Mobile Application Penetration Testing
-  - eMAPT
+- Web Application Penetration Testing
+  - BSCP
 
 - OSINT (Open-Source Intelligence)
 
