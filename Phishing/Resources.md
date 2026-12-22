@@ -42,6 +42,7 @@ https://github.com/An0nUD4Y/Evilginx-Phishlets
 
 ## Bot Guard
 - https://hideandsec.sh/books/research/page/bypassing_botguard_and_dbsc_technical_study/
+- https://research.aurainfosec.io/pentest/hook-line-and-phishlet/
 
 ## Evasion
 
