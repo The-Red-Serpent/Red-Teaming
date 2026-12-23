@@ -125,6 +125,7 @@ go install github.com/tomnomnom/waybackurls@latest
 go install github.com/lc/gau/v2/cmd/gau@latest
 go install github.com/projectdiscovery/katana/cmd/katana@latest
 go install github.com/bp0lr/gauplus@latest
+go install -v github.com/cc1a2b/jshunter/cmd/jshunter@latest
 go install github.com/Josue87/gotator@latest
 go install -v github.com/projectdiscovery/dnsx/cmd/dnsx@latest
 go install -v github.com/projectdiscovery/mapcidr/cmd/mapcidr@latest
