@@ -109,7 +109,7 @@ echo "[+] Installing Pivoting Tools..."
 sudo apt install -y ligolo-ng ligolo-mp sshuttle penelope pwncat
 
 echo "[+] Installing Active Directoty Tools..."
-sudo apt install -y bloodhound bloodhound-ce-python ldeep bloodyad snaffler-ng python3-ldapdomaindump
+sudo apt install -y bloodhound bloodhound-ce-python ldeep bloodyad snaffler-ng python3-ldapdomaindump arjun
 cargo install rusthound-ce
 cargo install rustscan
 cargo install domain-utils
