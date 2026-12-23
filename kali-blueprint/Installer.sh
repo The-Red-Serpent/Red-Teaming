@@ -103,7 +103,7 @@ fc-cache -f
 
 
 echo "[+] Installing Cloud Tools..."
-sudo apt install -y cloud-enum cloudbrute azurehound s3scanner
+sudo apt install -y cloud-enum cloudbrute azurehound s3scanner dalfox
 
 echo "[+] Installing Pivoting Tools..."
 sudo apt install -y ligolo-ng ligolo-mp sshuttle penelope pwncat
