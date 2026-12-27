@@ -2,6 +2,10 @@
 
 
 ## Core Skills to Develop
+
+- Web Application Penetration Testing
+  - BSCP
+ 
 - Active Directory Penetration Testing
   - CAPE
   - CRTP
@@ -20,16 +24,9 @@
 - Wi-Fi / Wireless Penetration Testing
   - CWPE
 
-- Web Application Penetration Testing
-  - BSCP
+- Terraform
 
 - OSINT (Open-Source Intelligence)
-
-
-- C programming Language
-  - https://www.sans.org/webcasts/intro-c-windows-devs
-
-- Terraform
 
 - Phishing Operations
   - Break Dev Evilginx Mastery Course
@@ -45,6 +42,9 @@
 ## Long-Term / Advanced Skills
 
 These are skills I expect to take significantly more time to develop, but ultimately want to master:
+
+- C programming Language
+  - https://www.sans.org/webcasts/intro-c-windows-devs
 
 - Windows Internals
   - https://trainsec.net/courses/windows-internals-bundle/
