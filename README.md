@@ -11,7 +11,12 @@
   - CARTP
   - CARTE
   - MCRTP
- 
+
+- AWS Penetration Testing
+  - ACRTP
+
+-  GCP Penetration Testing
+
 - Wi-Fi / Wireless Penetration Testing
   - CWPE
 
