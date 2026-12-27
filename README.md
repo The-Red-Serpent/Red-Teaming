@@ -4,11 +4,13 @@
 ## Core Skills to Develop
 - Active Directory Penetration Testing
   - CAPE
+  - CRTP
 
 - Azure AD / Entra ID Penetration Testing
   - OAOTC
   - CARTP
   - CARTE
+  - MCRTP
  
 - Wi-Fi / Wireless Penetration Testing
   - CWPE
@@ -39,6 +41,9 @@
 
 These are skills I expect to take significantly more time to develop, but ultimately want to master:
 
+- Windows Internals
+  - https://trainsec.net/courses/windows-internals-bundle/
+
 - x64 Assembly
   - https://trainsec.net/courses/x64-architecture-and-programming-part-1/
   - https://trainsec.net/courses/x64-architecture-and-programming-part-2/
@@ -56,6 +61,7 @@ These are skills I expect to take significantly more time to develop, but ultima
 
 - Malware Development
   - MalDev Academy
+  - Sektor7 Courses
 
 - AI Red Teaming
   - OSAI
