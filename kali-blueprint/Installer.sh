@@ -104,6 +104,7 @@ fc-cache -f
 
 echo "[+] Installing Cloud Tools..."
 sudo apt install -y cloud-enum cloudbrute azurehound s3scanner dalfox
+pipx install git+https://github.com/RedByte1337/GraphSpy
 
 echo "[+] Installing Pivoting Tools..."
 sudo apt install -y ligolo-ng ligolo-mp sshuttle penelope pwncat
