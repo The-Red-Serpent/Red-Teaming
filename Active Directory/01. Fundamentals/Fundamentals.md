@@ -212,18 +212,18 @@ Users and computers inherit the GPOs linked to the container they belong to.
 
 There are two primary Group Policy Object types:
 
-- **Local Group Policy**  applies only to a single machine and is managed independently.
-- **Domain-Based GPO** is managed through Active Directory and applies settings to groups of users or devices across the network.
+- Local Group Policy  applies only to a single machine and is managed independently.
+- Domain-Based GPO is managed through Active Directory and applies settings to groups of users or devices across the network.
 
 GPOs are structured into two scopes:
 
-- **User Configuration**: Controls the user environment – desktop settings, application access, folder redirection, and more.
-- **Computer Configuration**: Applies system-wide settings like firewall rules, password policies, and software controls.
+- User Configuration: Controls the user environment – desktop settings, application access, folder redirection, and more.
+- Computer Configuration: Applies system-wide settings like firewall rules, password policies, and software controls.
 
 Every Group Policy Object is made up of:
 
-- **Group Policy Template (GPT)**: Stored in the SYSVOL folder of domain controllers; contains policy files, scripts, and templates.
-- **Group Policy Container (GPC)**: Stored in Active Directory; holds metadata such as version, status, and permissions.
+- Group Policy Template (GPT): Stored in the SYSVOL folder of domain controllers; contains policy files, scripts, and templates.
+- Group Policy Container (GPC): Stored in Active Directory; holds metadata such as version, status, and permissions.
 
 ### Structure of a GPT folder
 
@@ -260,11 +260,11 @@ A Security Identifier (SID) is a unique value used in Windows operating systems 
 S-1-5-21-DomainIdentifier-RID
 ```
 
-- **S** → Indicates it is a Security Identifier (SID)
-- **1** → Revision level
-- **5** → Identifier authority (NT Authority)
-- **21-DomainIdentifier** → Unique identifier for the domain or computer
-- **RID** → Relative Identifier, identifying the specific user, group, or computer within that domain
+- S → Indicates it is a Security Identifier (SID)
+- 1 → Revision level
+- 5 → Identifier authority (NT Authority)
+- 21-DomainIdentifier → Unique identifier for the domain or computer
+- RID → Relative Identifier, identifying the specific user, group, or computer within that domain
 <br> </br>
 
 ## Relative Identifier
@@ -310,8 +310,8 @@ A standard ACE contains:
 </p>
 
 
-## Security Descriptor
-A Security Descriptor in Active Directory (AD) is a data structure attached to every directory object (such as a user, group, computer, or Organizational Unit) that defines who owns it, who can access or modify it, and how actions on it are audited.
+## nTSecurityDescriptor
+A nTSecurityDescriptor in Active Directory (AD) is a  Attribute attached to every directory object (such as a user, group, computer, or Organizational Unit) that defines who owns it, who can access or modify it, and how actions on it are audited.
 
 A security descriptor stored on an Active Directory object contains the following main elements:
 - Owner SID: A unique Security Identifier (SID) identifying the user or group that owns the object. The owner can change the object's permissions.
@@ -419,10 +419,10 @@ For example:
 | `msLAPS-PasswordExpirationTime` | Password expiration timestamp |
 | `msLAPS-EncryptedPasswordHistory` | Stores encrypted password history, when configured |
 ## Tombstone
-Tombstone is a container object in AD that holds deleted AD objects. When an object is deleted and the Recycle Bin is not enabled, the object enters the **Tombstone state** as a part of Active Directory’s internal process for marking deleted objects. When an object is deleted from AD, the object remains for a set period of time known as the `Tombstone Lifetime,` and the `isDeleted` attribute is set to `TRUE`. Once an object exceeds the `Tombstone Lifetime`, it will be entirely removed.
+Tombstone is a container object in AD that holds deleted AD objects. When an object is deleted and the Recycle Bin is not enabled, the object enters the Tombstone state as a part of Active Directory’s internal process for marking deleted objects. When an object is deleted from AD, the object remains for a set period of time known as the `Tombstone Lifetime,` and the `isDeleted` attribute is set to `TRUE`. Once an object exceeds the `Tombstone Lifetime`, it will be entirely removed.
 
-- A **deleted object placeholder** in AD.
-- Objects remain in **tombstoned** state for a **defined lifetime** before full deletion.
+- A deleted object placeholder in AD.
+- Objects remain in tombstoned state for a defined lifetime before full deletion.
 - Attribute `isDeleted = TRUE`.
 <br></br>
 
@@ -431,9 +431,9 @@ Tombstone is a container object in AD that holds deleted AD objects. When an obj
 
 <p align="justify">It is a feature that allows for the recovery of deleted AD objects, such as users, groups, and organizational units, without requiring a system restore. When an object is deleted, it enters a "soft delete" state where its data is preserved, and it can be restored with all its attributes, including group memberships and passwords</p>
  
-- Allows recovery of deleted AD objects with **attributes and group memberships preserved**.
-- Must be **enabled manually**.
-- Default retention: **180 days**.
+- Allows recovery of deleted AD objects with attributes and group memberships preserved.
+- Must be enabled manually.
+- Default retention: 180 days.
 <br></br>
 
 ## SYSVOL
@@ -453,14 +453,14 @@ AD is a Directory Service(A directory service is like a digital phone book or ca
 
 #### Key features provided by AD:
 
-| **Service Provided**                         | **Description**                                                             | **Component Involved**    |
+| Service Provided                         | Description                                                             | Component Involved    |
 | -------------------------------------------- | --------------------------------------------------------------------------- | ------------------------- |
-| **User and Computer Authentication**         | Verifies login credentials of users and computers.                          | AD DS                     |
-| **Assigning Permissions and Access Control** | Controls who can access which resources (files, printers, etc.).            | **AD DS**                 |
-| **Organizing and Storing Resource Info**     | Stores and organizes user accounts, computers, groups, and other resources. | **AD DS**                 |
-| **Applying Group Policies**                  | Enforces settings like password requirements, software installation, etc.   | **Group Policy in AD DS** |
-| **Centralized Management**                   | Allows centralized control of users, devices, and network resources.        | **AD DS**                 |
-| **Time Synchronization**                     | Ensures all computers in the network have synchronized time.                | **AD DS**                 |
+| User and Computer Authentication         | Verifies login credentials of users and computers.                          | AD DS                     |
+| Assigning Permissions and Access Control | Controls who can access which resources (files, printers, etc.).            | AD DS                 |
+| Organizing and Storing Resource Info     | Stores and organizes user accounts, computers, groups, and other resources. | AD DS                 |
+| Applying Group Policies                  | Enforces settings like password requirements, software installation, etc.   | Group Policy in AD DS |
+| Centralized Management                   | Allows centralized control of users, devices, and network resources.        | AD DS                 |
+| Time Synchronization                     | Ensures all computers in the network have synchronized time.                | AD DS                 |
 
 
 
