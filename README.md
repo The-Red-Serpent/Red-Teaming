@@ -1,6 +1,5 @@
 #  Red Team Skill Roadmap
 
-
 ## Core Skills to Develop
 
 - Web Application Penetration Testing
@@ -43,15 +42,18 @@
 
 These are skills I expect to take significantly more time to develop, but ultimately want to master:
 
-- C programming Language
-  - https://www.sans.org/webcasts/intro-c-windows-devs
-
-- Windows Internals
-  - https://trainsec.net/courses/windows-internals-bundle/
-
 - x64 Assembly
   - https://trainsec.net/courses/x64-architecture-and-programming-part-1/
   - https://trainsec.net/courses/x64-architecture-and-programming-part-2/
+  - Assembly Programming for Malware Development - WKL
+
+
+- C programming Language
+  - https://www.sans.org/webcasts/intro-c-windows-devs
+  - C Programming for Malware Development - WKL
+
+- Windows Internals
+  - https://trainsec.net/courses/windows-internals-bundle/
 
 - WinDBG
   - https://trainsec.net/courses/mastering-windbg/
