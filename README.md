@@ -37,7 +37,6 @@
   - Radio Frequency (RF)
 
 
-
 ## Long-Term / Advanced Skills
 
 These are skills I expect to take significantly more time to develop, but ultimately want to master:
