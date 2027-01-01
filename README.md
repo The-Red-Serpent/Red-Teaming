@@ -23,7 +23,9 @@
 - Wi-Fi / Wireless Penetration Testing
   - CWPE
 
-- Terraform
+- C2 Framework Mastery
+  - adaptix
+  - Mythic
 
 - OSINT (Open-Source Intelligence)
 
