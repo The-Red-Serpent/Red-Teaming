@@ -14,6 +14,8 @@
 - Same Origin Policy
 - http req smuggling 
 - web cache deception/poisoining
+- XSS
+- Path Traversal
 
 ## Wi-Fi
 - Karma Attack
@@ -62,6 +64,7 @@
 
 - Kerbroasting
 - Asreproasting
+- LSASS
 - Shadow Credentials Attack
 - Constrained, Unconstrained, Resource Based Constrained Delegation
 - COM/ DCOM
@@ -72,6 +75,7 @@
   - ESC11
 - Generic All, Generic Write
 - PKI
+- DCSync Attack
 - NTLM relay Attacks
 - Parent Child Trust Attack (SID injection Attack)
 - U2U authentication
@@ -99,6 +103,7 @@
 ## Malware Development
 
 - What is API Hooking
+- What is Process Injection
 - Difference between direct and indirect syscalls
 - What is Hells's gate
 - what is Halo's gate
