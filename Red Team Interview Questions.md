@@ -6,6 +6,15 @@
 - NAT and types of NAT
 - Difference between AV, EDR, XDR, SIEM
 
+## Web
+- Subdomain Takeover Vulnerability
+- SSRF
+- CSRF
+- Pre Flight Request
+- Same Origin Policy
+- http req smuggling 
+- web cache deception/poisoining
+
 ## Wi-Fi
 - Karma Attack
 - How would you setup a Rogue Access Point
